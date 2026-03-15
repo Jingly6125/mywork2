@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="BookFlightTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/book_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/book_title_margin_start</item>
+    </style>
+
+    <style name="BookFlightSubtitle">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/book_subtitle_size</item>
+        <item name="android:layout_marginTop">@dimen/book_subtitle_margin_top</item>
+        <item name="android:layout_marginStart">@dimen/book_subtitle_margin_start</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookHeroLabel">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/book_hero_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:alpha">0.7</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookAirportCode">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/book_hero_airport_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookTimeText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/book_hero_time_size</item>
+        <item name="android:alpha">0.8</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookSectionLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/book_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookFieldLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/book_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:layout_marginTop">@dimen/book_label_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/book_input_height</item>
+        <item name="android:layout_marginTop">@dimen/book_input_margin_top</item>
+        <item name="android:background">@drawable/input_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/gray_mid</item>
+        <item name="android:paddingStart">@dimen/book_input_padding_h</item>
+        <item name="android:paddingEnd">@dimen/book_input_padding_h</item>
+        <item name="android:textSize">@dimen/book_input_text_size</item>
+    </style>
+
+    <style name="BookInfoRowLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/book_info_text_size</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookTotalAmount">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/book_total_amount_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="BookProceedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/book_btn_proceed_height</item>
+        <item name="android:layout_marginTop">@dimen/book_btn_proceed_margin_top</item>
+        <item name="android:background">@drawable/btn_primary_bg</item>
+        <item name="android:textColor">@color/navy_dark</item>
+        <item name="android:textSize">@dimen/book_btn_proceed_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="BookCancelButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/book_btn_cancel_height</item>
+        <item name="android:layout_marginTop">@dimen/book_btn_cancel_margin_top</item>
+        <item name="android:background">@drawable/btn_outline_danger_bg</item>
+        <item name="android:textColor">#EF476F</item>
+        <item name="android:textSize">@dimen/book_btn_cancel_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="BookErrorText">
+        <item name="android:textColor">#EF476F</item>
+        <item name="android:textSize">@dimen/book_error_size</item>
+        <item name="android:layout_marginTop">@dimen/book_error_margin_top</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

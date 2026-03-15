@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="admin_portal_label">ADMIN PORTAL</string>
+    <string name="admin_dashboard_title">AeroBook Control</string>
+    <string name="admin_btn_logout">Logout</string>
+
+    <string name="admin_section_overview">OVERVIEW</string>
+    <string name="admin_stat_flights">Total Flights</string>
+    <string name="admin_stat_bookings">Total Bookings</string>
+
+    <string name="admin_section_management">MANAGEMENT</string>
+
+    <string name="admin_card_add_title">Add New Flight</string>
+    <string name="admin_card_add_desc">Schedule a new flight route</string>
+
+    <string name="admin_card_bookings_title">View All Bookings</string>
+    <string name="admin_card_bookings_desc">See all passenger booking records</string>
+
+    <string name="admin_card_manage_title">Manage Flights</string>
+    <string name="admin_card_manage_desc">Update status, edit or delete flights</string>
+
+    <string name="admin_footer">AeroBook Admin v1.0</string>
+
+</resources>

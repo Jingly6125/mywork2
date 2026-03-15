@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ManageTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/manage_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/manage_title_margin_start</item>
+    </style>
+
+    <style name="ManageSubtitle">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/manage_subtitle_size</item>
+        <item name="android:layout_marginTop">@dimen/manage_subtitle_margin_top</item>
+        <item name="android:layout_marginStart">@dimen/manage_subtitle_margin_start</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageStatNumber">
+        <item name="android:textSize">@dimen/manage_stat_number_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageStatLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/manage_stat_label_size</item>
+        <item name="android:layout_marginTop">@dimen/manage_stat_label_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageSectionLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/manage_section_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageItemFlightNo">
+        <item name="android:textColor">@color/sky_blue</item>
+        <item name="android:textSize">@dimen/manage_item_flight_no_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageItemStatusBadge">
+        <item name="android:background">@drawable/badge_info_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/manage_item_badge_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">@dimen/manage_item_badge_padding_h</item>
+        <item name="android:paddingEnd">@dimen/manage_item_badge_padding_h</item>
+        <item name="android:paddingTop">@dimen/manage_item_badge_padding_v</item>
+        <item name="android:paddingBottom">@dimen/manage_item_badge_padding_v</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageItemRoute">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/manage_item_route_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">@dimen/manage_item_route_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageItemMeta">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/manage_item_meta_size</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageItemRowLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/manage_item_meta_size</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageUpdateButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">@dimen/manage_btn_height</item>
+        <item name="android:background">@drawable/btn_outline_bg</item>
+        <item name="android:textColor">@color/sky_blue</item>
+        <item name="android:textSize">@dimen/manage_btn_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="ManageDeleteButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">@dimen/manage_btn_height</item>
+        <item name="android:background">@drawable/btn_outline_danger_bg</item>
+        <item name="android:textColor">#EF476F</item>
+        <item name="android:textSize">@dimen/manage_btn_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="ManageEmptyTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/manage_empty_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/manage_empty_title_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="ManageEmptyDesc">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/manage_empty_desc_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/manage_empty_desc_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="mpesa_title">M-Pesa Payment</string>
+    <string name="mpesa_subtitle">Complete your booking via M-Pesa</string>
+
+    <string name="mpesa_brand_name">M-Pesa</string>
+    <string name="mpesa_brand_desc">Secure mobile payment by Safaricom</string>
+
+    <string name="mpesa_section_summary">ORDER SUMMARY</string>
+    <string name="mpesa_label_route">Route</string>
+    <string name="mpesa_label_flight_no">Flight No</string>
+    <string name="mpesa_label_date">Date</string>
+    <string name="mpesa_label_seats">Seats</string>
+    <string name="mpesa_label_total">Total Amount</string>
+
+    <string name="mpesa_section_phone">M-PESA PHONE NUMBER</string>
+    <string name="mpesa_phone_desc">Enter the number registered with M-Pesa</string>
+    <string name="mpesa_prefix">+254</string>
+    <string name="mpesa_hint_phone">7XXXXXXXX</string>
+
+    <string name="mpesa_processing">Waiting for M-Pesa confirmation…</string>
+    <string name="mpesa_processing_stk">STK push sent. Check your phone…</string>
+
+    <string name="mpesa_btn_pay">Pay Now via M-Pesa</string>
+    <string name="mpesa_btn_simulate">Simulate Payment (Test Mode)</string>
+
+    <string name="mpesa_info">You will receive a push notification on your phone to confirm the payment. Ensure your M-Pesa line has sufficient funds.</string>
+
+    <string name="mpesa_error_empty">Please enter your M-Pesa phone number</string>
+    <string name="mpesa_error_invalid">Enter a valid number e.g. 0712345678</string>
+    <string name="mpesa_error_failed">Payment failed. Please try again.</string>
+    <string name="mpesa_error_network">Network error. Check your connection.</string>
+
+    <string name="cd_mpesa_back">Go back</string>
+
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AeroBook</string>
+    <string name="welcome_title">Welcome to AeroBook</string>
+    <string name="welcome_subtitle">Your Sky, Your Journey</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_admin_login">Admin Login</string>
+    <string name="btn_search">Search Flights</string>
+    <string name="btn_book">Book Now</string>
+    <string name="btn_confirm">Confirm &amp; Pay</string>
+    <string name="btn_track">Track Flight</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_from">From (e.g. NBO)</string>
+    <string name="hint_to">To (e.g. MBA)</string>
+    <string name="hint_date">Date (YYYY-MM-DD)</string>
+    <string name="hint_flight_no">Flight Number</string>
+    <string name="mpesa_prompt">Enter M-Pesa Phone Number</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="admin_secret">Admin Secret Code</string>
+</resources>

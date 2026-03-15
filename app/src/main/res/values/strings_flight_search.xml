@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="search_title">Search Flights</string>
+    <string name="search_subtitle">Find available flights for your route</string>
+
+    <string name="search_section_form">SEARCH FLIGHTS</string>
+    <string name="search_label_from">FROM</string>
+    <string name="search_label_to">TO</string>
+    <string name="search_label_date">DATE</string>
+
+    <string name="search_hint_from">NBO</string>
+    <string name="search_hint_to">MBA</string>
+    <string name="search_hint_date">YYYY-MM-DD</string>
+
+    <string name="search_btn">Search Flights</string>
+
+    <string name="search_section_popular">POPULAR ROUTES</string>
+    <string name="search_route_nbo_mba">NBO → MBA</string>
+    <string name="search_route_nbo_mba_desc">Nairobi · Mombasa</string>
+    <string name="search_route_mba_nbo">MBA → NBO</string>
+    <string name="search_route_mba_nbo_desc">Mombasa · Nairobi</string>
+    <string name="search_route_nbo_kis">NBO → KIS</string>
+    <string name="search_route_nbo_kis_desc">Nairobi · Kisumu</string>
+    <string name="search_route_nbo_ebb">NBO → EBB</string>
+    <string name="search_route_nbo_ebb_desc">Nairobi · Entebbe</string>
+
+    <string name="search_section_results">RESULTS</string>
+    <string name="search_result_count">%1$d flight(s) found</string>
+
+    <string name="search_empty_title">No flights found</string>
+    <string name="search_empty_desc">Try a different route or date</string>
+
+    <string name="search_error_empty">Please fill in all fields</string>
+    <string name="search_error_same">Origin and destination cannot be the same</string>
+
+    <string name="cd_search_back">Go back</string>
+
+</resources>

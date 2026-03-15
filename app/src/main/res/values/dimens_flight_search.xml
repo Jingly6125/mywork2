@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="search_screen_padding">24dp</dimen>
+    <dimen name="search_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="search_back_btn_size">40dp</dimen>
+    <dimen name="search_title_margin_start">16dp</dimen>
+    <dimen name="search_title_size">22sp</dimen>
+    <dimen name="search_subtitle_margin_start">56dp</dimen>
+    <dimen name="search_subtitle_margin_top">6dp</dimen>
+    <dimen name="search_subtitle_size">13sp</dimen>
+
+    <dimen name="search_form_card_margin_top">24dp</dimen>
+    <dimen name="search_form_card_padding">20dp</dimen>
+    <dimen name="search_form_label_size">11sp</dimen>
+
+    <dimen name="search_field_margin_top">16dp</dimen>
+    <dimen name="search_label_size">11sp</dimen>
+    <dimen name="search_input_height">52dp</dimen>
+    <dimen name="search_input_margin_top">6dp</dimen>
+    <dimen name="search_input_padding_h">16dp</dimen>
+    <dimen name="search_input_text_size">15sp</dimen>
+    <dimen name="search_pair_gap">8dp</dimen>
+    <dimen name="search_arrow_size">22sp</dimen>
+
+    <dimen name="search_btn_height">52dp</dimen>
+    <dimen name="search_btn_margin_top">20dp</dimen>
+    <dimen name="search_btn_text_size">16sp</dimen>
+
+    <dimen name="search_section_margin_top">24dp</dimen>
+    <dimen name="search_section_label_size">11sp</dimen>
+
+    <dimen name="search_route_card_height">60dp</dimen>
+    <dimen name="search_route_card_margin_top">12dp</dimen>
+    <dimen name="search_route_card_gap">8dp</dimen>
+    <dimen name="search_route_card_padding">10dp</dimen>
+    <dimen name="search_route_title_size">13sp</dimen>
+    <dimen name="search_route_desc_size">11sp</dimen>
+    <dimen name="search_route_desc_margin_top">2dp</dimen>
+
+    <dimen name="search_results_margin_top">28dp</dimen>
+    <dimen name="search_result_count_size">12sp</dimen>
+    <dimen name="search_result_list_margin_top">12dp</dimen>
+
+    <dimen name="search_empty_padding">40dp</dimen>
+    <dimen name="search_empty_icon_size">40sp</dimen>
+    <dimen name="search_empty_title_size">16sp</dimen>
+    <dimen name="search_empty_title_margin_top">12dp</dimen>
+    <dimen name="search_empty_desc_size">13sp</dimen>
+    <dimen name="search_empty_desc_margin_top">6dp</dimen>
+
+</resources>

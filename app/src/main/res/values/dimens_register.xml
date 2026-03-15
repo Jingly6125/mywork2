@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="register_screen_padding">28dp</dimen>
+    <dimen name="register_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="register_back_btn_size">40dp</dimen>
+
+    <dimen name="register_icon_size">80dp</dimen>
+    <dimen name="register_icon_margin_top">28dp</dimen>
+    <dimen name="register_icon_text_size">36sp</dimen>
+
+    <dimen name="register_title_size">30sp</dimen>
+    <dimen name="register_title_margin_top">20dp</dimen>
+
+    <dimen name="register_subtitle_size">14sp</dimen>
+    <dimen name="register_subtitle_margin_top">6dp</dimen>
+
+    <dimen name="register_accent_width">40dp</dimen>
+    <dimen name="register_accent_height">3dp</dimen>
+    <dimen name="register_accent_margin_top">16dp</dimen>
+
+    <dimen name="register_first_label_margin_top">32dp</dimen>
+    <dimen name="register_label_margin_top">20dp</dimen>
+    <dimen name="register_label_size">11sp</dimen>
+
+    <dimen name="register_input_height">52dp</dimen>
+    <dimen name="register_input_margin_top">6dp</dimen>
+    <dimen name="register_input_padding_h">16dp</dimen>
+    <dimen name="register_input_text_size">15sp</dimen>
+
+    <dimen name="register_error_margin_top">12dp</dimen>
+    <dimen name="register_error_size">13sp</dimen>
+
+    <dimen name="register_btn_height">56dp</dimen>
+    <dimen name="register_btn_margin_top">28dp</dimen>
+    <dimen name="register_btn_text_size">16sp</dimen>
+
+    <dimen name="register_divider_margin_top">24dp</dimen>
+    <dimen name="register_divider_text_size">13sp</dimen>
+    <dimen name="register_divider_text_margin_h">12dp</dimen>
+
+    <dimen name="register_login_btn_height">52dp</dimen>
+    <dimen name="register_login_btn_margin_top">16dp</dimen>
+    <dimen name="register_login_btn_text_size">15sp</dimen>
+
+</resources>

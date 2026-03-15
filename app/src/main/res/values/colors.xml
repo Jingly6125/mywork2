@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette -->
+    <color name="navy_dark">#0A1628</color>
+    <color name="navy_mid">#152642</color>
+    <color name="navy_light">#1E3A5F</color>
+    <color name="sky_blue">#00B4D8</color>
+    <color name="sky_light">#90E0EF</color>
+    <color name="gold">#FFD166</color>
+    <color name="gold_dark">#F4A261</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="gray_light">#F0F4F8</color>
+    <color name="gray_mid">#8899AA</color>
+    <color name="success">#06D6A0</color>
+    <color name="error">#EF476F</color>
+    <color name="card_bg">#1A2E4A</color>
+    <color name="input_bg">#0D1F35</color>
+    <color name="divider">#2A3F5F</color>
+</resources>

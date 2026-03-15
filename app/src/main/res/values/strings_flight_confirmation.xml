@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm_title">Booking Confirmed!</string>
+    <string name="confirm_subtitle">Your flight has been booked successfully</string>
+
+    <string name="confirm_section_ref">BOOKING REFERENCE</string>
+    <string name="confirm_ref_save_hint">Save this reference for check-in</string>
+    <string name="confirm_paid_badge">PAID via M-Pesa</string>
+
+    <string name="confirm_section_details">FLIGHT DETAILS</string>
+    <string name="confirm_label_flight_no">Flight Number</string>
+    <string name="confirm_label_date">Date</string>
+    <string name="confirm_label_seats">Seats Booked</string>
+    <string name="confirm_label_phone">M-Pesa Number</string>
+    <string name="confirm_label_total">Total Paid</string>
+
+    <string name="confirm_btn_dashboard">Go to Dashboard</string>
+    <string name="confirm_btn_track">Track This Flight</string>
+
+</resources>

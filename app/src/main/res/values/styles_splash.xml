@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="SplashAppName">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/splash_app_name_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:layout_marginTop">@dimen/splash_app_name_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="SplashTagline">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/splash_tagline_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/splash_tagline_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="SplashPassengerButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/splash_btn_passenger_height</item>
+        <item name="android:background">@drawable/btn_primary_bg</item>
+        <item name="android:textColor">@color/navy_dark</item>
+        <item name="android:textSize">@dimen/splash_btn_passenger_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="SplashRegisterButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/splash_btn_register_height</item>
+        <item name="android:layout_marginTop">@dimen/splash_btn_register_margin_top</item>
+        <item name="android:background">@drawable/btn_outline_bg</item>
+        <item name="android:textColor">@color/sky_blue</item>
+        <item name="android:textSize">@dimen/splash_btn_register_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="SplashAdminButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/splash_btn_admin_height</item>
+        <item name="android:layout_marginTop">@dimen/splash_btn_admin_margin_top</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/splash_btn_admin_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+</resources>

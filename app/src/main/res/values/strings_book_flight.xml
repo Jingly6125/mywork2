@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="book_title">Book Flight</string>
+    <string name="book_subtitle">Review and confirm your booking</string>
+
+    <string name="book_section_summary">FLIGHT SUMMARY</string>
+    <string name="book_label_flight_no">Flight No</string>
+    <string name="book_label_date">Date</string>
+
+    <string name="book_section_details">BOOKING DETAILS</string>
+    <string name="book_label_seats">NUMBER OF SEATS</string>
+    <string name="book_hint_seats">e.g. 1</string>
+    <string name="book_label_available">Available seats</string>
+    <string name="book_label_price_per_seat">Price per seat</string>
+
+    <string name="book_label_phone">M-PESA PHONE NUMBER</string>
+    <string name="book_hint_phone">07XXXXXXXX</string>
+
+    <string name="book_section_total">TOTAL COST</string>
+    <string name="book_total_desc">Seats × price per seat</string>
+    <string name="book_total_default">KES 0</string>
+
+    <string name="book_btn_proceed">Proceed to M-Pesa Payment</string>
+    <string name="book_btn_cancel">Cancel</string>
+
+    <string name="book_error_empty">Please fill in all fields</string>
+    <string name="book_error_seats_zero">Number of seats must be at least 1</string>
+    <string name="book_error_seats_exceed">Not enough available seats</string>
+    <string name="book_error_phone">Enter a valid phone number e.g. 07XXXXXXXX</string>
+    <string name="book_error_failed">Booking failed. Please try again.</string>
+
+    <string name="cd_book_back">Go back</string>
+
+</resources>

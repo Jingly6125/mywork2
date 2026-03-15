@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="book_screen_padding">24dp</dimen>
+    <dimen name="book_screen_paddingbook_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="book_back_btn_size">40dp</dimen>
+    <dimen name="book_title_margin_start">16dp</dimen>
+    <dimen name="book_title_size">22sp</dimen>
+    <dimen name="book_subtitle_margin_start">56dp</dimen>
+    <dimen name="book_subtitle_margin_top">6dp</dimen>
+    <dimen name="book_subtitle_size">13sp</dimen>
+
+    <dimen name="book_hero_margin_top">24dp</dimen>
+    <dimen name="book_hero_padding">20dp</dimen>
+    <dimen name="book_hero_label_size">11sp</dimen>
+    <dimen name="book_hero_airport_size">28sp</dimen>
+    <dimen name="book_hero_time_size">13sp</dimen>
+    <dimen name="book_hero_plane_size">22sp</dimen>
+    <dimen name="book_hero_meta_size">12sp</dimen>
+    <dimen name="book_hero_value_size">15sp</dimen>
+
+    <dimen name="book_card_margin_top">20dp</dimen>
+    <dimen name="book_card_padding">20dp</dimen>
+    <dimen name="book_label_size">11sp</dimen>
+    <dimen name="book_label_margin_top">16dp</dimen>
+
+    <dimen name="book_input_height">52dp</dimen>
+    <dimen name="book_input_margin_top">6dp</dimen>
+    <dimen name="book_input_padding_h">16dp</dimen>
+    <dimen name="book_input_text_size">15sp</dimen>
+
+    <dimen name="book_info_row_margin_top">8dp</dimen>
+    <dimen name="book_info_text_size">12sp</dimen>
+
+    <dimen name="book_divider_margin">16dp</dimen>
+
+    <dimen name="book_total_card_margin_top">16dp</dimen>
+    <dimen name="book_total_card_padding">20dp</dimen>
+    <dimen name="book_total_label_size">11sp</dimen>
+    <dimen name="book_total_desc_size">12sp</dimen>
+    <dimen name="book_total_amount_size">24sp</dimen>
+
+    <dimen name="book_error_margin_top">12dp</dimen>
+    <dimen name="book_error_size">13sp</dimen>
+
+    <dimen name="book_btn_proceed_height">56dp</dimen>
+    <dimen name="book_btn_proceed_margin_top">24dp</dimen>
+    <dimen name="book_btn_proceed_text_size">15sp</dimen>
+
+    <dimen name="book_btn_cancel_height">52dp</dimen>
+    <dimen name="book_btn_cancel_margin_top">12dp</dimen>
+    <dimen name="book_btn_cancel_text_size">15sp</dimen>
+
+</resources>

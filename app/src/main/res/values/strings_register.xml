@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join AeroBook and start booking flights</string>
+
+    <string name="register_label_name">FULL NAME</string>
+    <string name="register_label_email">EMAIL ADDRESS</string>
+    <string name="register_label_phone">PHONE NUMBER</string>
+    <string name="register_label_password">PASSWORD</string>
+    <string name="register_label_confirm">CONFIRM PASSWORD</string>
+
+    <string name="register_hint_name">John Doe</string>
+    <string name="register_hint_email">you@example.com</string>
+    <string name="register_hint_phone">07XXXXXXXX</string>
+    <string name="register_hint_password">Minimum 6 characters</string>
+    <string name="register_hint_confirm">Re-enter your password</string>
+
+    <string name="register_btn">Create Account</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_btn_login">Sign In</string>
+
+    <string name="register_error_empty">All fields are required</string>
+    <string name="register_error_email">Enter a valid email address</string>
+    <string name="register_error_phone">Enter a valid phone number</string>
+    <string name="register_error_password_short">Password must be at least 6 characters</string>
+    <string name="register_error_password_match">Passwords do not match</string>
+    <string name="register_error_email_exists">An account with this email already exists</string>
+    <string name="register_error_failed">Registration failed. Please try again.</string>
+
+    <string name="register_success">Account created successfully!</string>
+
+    <string name="cd_register_back">Go back</string>
+
+</resources>

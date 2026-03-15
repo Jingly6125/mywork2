@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="admin_screen_padding">20dp</dimen>
+    <dimen name="admin_header_margin_top">8dp</dimen>
+
+    <dimen name="admin_portal_label_size">11sp</dimen>
+    <dimen name="admin_title_size">24sp</dimen>
+    <dimen name="admin_title_margin_top">2dp</dimen>
+    <dimen name="admin_logout_btn_height">36dp</dimen>
+    <dimen name="admin_logout_text_size">13sp</dimen>
+
+    <dimen name="admin_divider_margin_top">16dp</dimen>
+
+    <dimen name="admin_section_label_size">11sp</dimen>
+    <dimen name="admin_section_margin_top">20dp</dimen>
+
+    <dimen name="admin_stats_margin_top">12dp</dimen>
+    <dimen name="admin_stat_card_height">100dp</dimen>
+    <dimen name="admin_stat_card_gap">8dp</dimen>
+    <dimen name="admin_stat_number_size">32sp</dimen>
+    <dimen name="admin_stat_label_size">12sp</dimen>
+    <dimen name="admin_stat_label_margin_top">4dp</dimen>
+
+    <dimen name="admin_management_margin_top">28dp</dimen>
+    <dimen name="admin_card_height">72dp</dimen>
+    <dimen name="admin_card_gap">10dp</dimen>
+    <dimen name="admin_card_padding_h">16dp</dimen>
+
+    <dimen name="admin_icon_circle_size">44dp</dimen>
+    <dimen name="admin_icon_size">20sp</dimen>
+    <dimen name="admin_card_text_margin_start">16dp</dimen>
+    <dimen name="admin_card_title_size">15sp</dimen>
+    <dimen name="admin_card_desc_size">12sp</dimen>
+    <dimen name="admin_card_desc_margin_top">2dp</dimen>
+    <dimen name="admin_card_arrow_size">26sp</dimen>
+
+    <dimen name="admin_footer_margin_top">16dp</dimen>
+    <dimen name="admin_footer_margin_bottom">40dp</dimen>
+    <dimen name="admin_footer_size">12sp</dimen>
+
+</resources>

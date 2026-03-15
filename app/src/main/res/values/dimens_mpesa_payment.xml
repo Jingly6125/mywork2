@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="mpesa_screen_padding">24dp</dimen>
+    <dimen name="mpesa_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="mpesa_back_btn_size">40dp</dimen>
+    <dimen name="mpesa_title_margin_start">16dp</dimen>
+    <dimen name="mpesa_title_size">22sp</dimen>
+    <dimen name="mpesa_subtitle_margin_start">56dp</dimen>
+    <dimen name="mpesa_subtitle_margin_top">6dp</dimen>
+    <dimen name="mpesa_subtitle_size">13sp</dimen>
+
+    <dimen name="mpesa_brand_card_margin_top">24dp</dimen>
+    <dimen name="mpesa_brand_card_padding">20dp</dimen>
+    <dimen name="mpesa_brand_icon_size">52dp</dimen>
+    <dimen name="mpesa_brand_icon_text_size">24sp</dimen>
+    <dimen name="mpesa_brand_name_size">20sp</dimen>
+    <dimen name="mpesa_brand_desc_size">12sp</dimen>
+    <dimen name="mpesa_brand_desc_margin_top">2dp</dimen>
+    <dimen name="mpesa_brand_text_margin_start">16dp</dimen>
+
+    <dimen name="mpesa_card_margin_top">16dp</dimen>
+    <dimen name="mpesa_card_padding">20dp</dimen>
+    <dimen name="mpesa_section_label_size">11sp</dimen>
+
+    <dimen name="mpesa_row_margin_top">10dp</dimen>
+    <dimen name="mpesa_row_label_size">13sp</dimen>
+    <dimen name="mpesa_row_value_size">13sp</dimen>
+    <dimen name="mpesa_divider_margin">14dp</dimen>
+    <dimen name="mpesa_total_label_size">15sp</dimen>
+    <dimen name="mpesa_total_value_size">22sp</dimen>
+
+    <dimen name="mpesa_phone_desc_margin_top">4dp</dimen>
+    <dimen name="mpesa_phone_desc_size">12sp</dimen>
+    <dimen name="mpesa_phone_input_height">52dp</dimen>
+    <dimen name="mpesa_phone_input_margin_top">10dp</dimen>
+    <dimen name="mpesa_prefix_margin_start">14dp</dimen>
+    <dimen name="mpesa_prefix_size">15sp</dimen>
+    <dimen name="mpesa_prefix_divider_margin_h">10dp</dimen>
+    <dimen name="mpesa_phone_text_size">15sp</dimen>
+    <dimen name="mpesa_phone_padding_end">14dp</dimen>
+
+    <dimen name="mpesa_processing_margin_top">16dp</dimen>
+    <dimen name="mpesa_processing_padding">16dp</dimen>
+    <dimen name="mpesa_processing_icon_size">24dp</dimen>
+    <dimen name="mpesa_processing_icon_margin_end">14dp</dimen>
+    <dimen name="mpesa_processing_text_size">13sp</dimen>
+
+    <dimen name="mpesa_error_margin_top">12dp</dimen>
+    <dimen name="mpesa_error_size">13sp</dimen>
+
+    <dimen name="mpesa_btn_pay_height">56dp</dimen>
+    <dimen name="mpesa_btn_pay_margin_top">24dp</dimen>
+    <dimen name="mpesa_btn_pay_text_size">16sp</dimen>
+
+    <dimen name="mpesa_btn_simulate_height">52dp</dimen>
+    <dimen name="mpesa_btn_simulate_margin_top">12dp</dimen>
+    <dimen name="mpesa_btn_simulate_text_size">14sp</dimen>
+
+    <dimen name="mpesa_info_margin_top">16dp</dimen>
+    <dimen name="mpesa_info_padding">14dp</dimen>
+    <dimen name="mpesa_info_icon_size">16sp</dimen>
+    <dimen name="mpesa_info_icon_margin_end">10dp</dimen>
+    <dimen name="mpesa_info_text_size">12sp</dimen>
+
+</resources>

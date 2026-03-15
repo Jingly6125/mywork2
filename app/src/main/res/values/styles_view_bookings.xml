@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="VbTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/vb_title_margin_start</item>
+    </style>
+
+    <style name="VbSubtitle">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/vb_subtitle_size</item>
+        <item name="android:layout_marginTop">@dimen/vb_subtitle_margin_top</item>
+        <item name="android:layout_marginStart">@dimen/vb_subtitle_margin_start</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbStatNumber">
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbStatLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/vb_stat_label_size</item>
+        <item name="android:layout_marginTop">@dimen/vb_stat_label_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbSectionLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/vb_section_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemRef">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/vb_item_ref_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemStatusBadge">
+        <item name="android:background">@drawable/badge_success_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_item_badge_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">@dimen/vb_item_badge_padding_h</item>
+        <item name="android:paddingEnd">@dimen/vb_item_badge_padding_h</item>
+        <item name="android:paddingTop">@dimen/vb_item_badge_padding_v</item>
+        <item name="android:paddingBottom">@dimen/vb_item_badge_padding_v</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemPassengerName">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_item_name_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">@dimen/vb_item_name_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemRoute">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/vb_item_route_size</item>
+        <item name="android:layout_marginTop">@dimen/vb_item_route_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemRowLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/vb_item_row_label_size</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemRowValue">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_item_row_value_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemTotalLabel">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_item_total_label_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbItemTotalValue">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/vb_item_total_value_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbEmptyTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/vb_empty_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/vb_empty_title_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="VbEmptyDesc">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/vb_empty_desc_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/vb_empty_desc_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

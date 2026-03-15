@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="add_flight_title">Add New Flight</string>
+    <string name="add_flight_subtitle">Fill in all fields to schedule a flight</string>
+
+    <string name="add_label_flight_no">FLIGHT NUMBER</string>
+    <string name="add_label_from">FROM</string>
+    <string name="add_label_to">TO</string>
+    <string name="add_label_date">FLIGHT DATE</string>
+    <string name="add_label_dep">DEPARTURE TIME</string>
+    <string name="add_label_arr">ARRIVAL TIME</string>
+    <string name="add_label_seats">AVAILABLE SEATS</string>
+    <string name="add_label_price">PRICE PER SEAT (KES)</string>
+
+    <string name="add_hint_flight_no">e.g. KQ501</string>
+    <string name="add_hint_from">NBO</string>
+    <string name="add_hint_to">MBA</string>
+    <string name="add_hint_date">YYYY-MM-DD</string>
+    <string name="add_hint_dep">06:00</string>
+    <string name="add_hint_arr">07:10</string>
+    <string name="add_hint_seats">e.g. 120</string>
+    <string name="add_hint_price">e.g. 5500</string>
+
+    <string name="add_btn_submit">Add Flight</string>
+
+    <string name="add_info_iata">Use IATA codes: NBO = Nairobi, MBA = Mombasa, KIS = Kisumu, EBB = Entebbe, DAR = Dar es Salaam</string>
+
+    <string name="add_error_empty">All fields are required</string>
+    <string name="add_error_number">Invalid seats or price value</string>
+    <string name="add_error_duplicate">Flight number already exists</string>
+    <string name="add_error_failed">Failed to add flight. Try again.</string>
+    <string name="add_success">Flight added successfully!</string>
+
+    <string name="cd_add_back">Go back</string>
+
+</resources>

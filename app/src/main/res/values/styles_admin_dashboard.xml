@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AdminPortalLabel">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/admin_portal_label_size</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="AdminDashboardTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/admin_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">@dimen/admin_title_margin_top</item>
+    </style>
+
+    <style name="AdminLogoutButton">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/admin_logout_text_size</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:layout_height">@dimen/admin_logout_btn_height</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="AdminSectionLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/admin_section_label_size</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_marginTop">@dimen/admin_section_margin_top</item>
+    </style>
+
+    <style name="AdminStatNumber">
+        <item name="android:textSize">@dimen/admin_stat_number_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="AdminStatLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/admin_stat_label_size</item>
+        <item name="android:layout_marginTop">@dimen/admin_stat_label_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="AdminMenuCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/admin_card_height</item>
+        <item name="android:background">@drawable/card_bg</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">@dimen/admin_card_padding_h</item>
+        <item name="android:paddingEnd">@dimen/admin_card_padding_h</item>
+        <item name="android:layout_marginTop">@dimen/admin_card_gap</item>
+    </style>
+
+    <style name="AdminCardTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/admin_card_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="AdminCardDesc">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/admin_card_desc_size</item>
+        <item name="android:layout_marginTop">@dimen/admin_card_desc_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="AdminCardArrow">
+        <item name="android:textSize">@dimen/admin_card_arrow_size</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="AdminFooterText">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/admin_footer_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/admin_footer_margin_top</item>
+        <item name="android:layout_marginBottom">@dimen/admin_footer_margin_bottom</item>
+    </style>
+
+</resources>

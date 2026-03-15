@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="manage_title">Manage Flights</string>
+    <string name="manage_subtitle">Update status or delete scheduled flights</string>
+
+    <string name="manage_stat_total">Total Flights</string>
+    <string name="manage_stat_scheduled">Scheduled</string>
+
+    <string name="manage_section_all">ALL FLIGHTS</string>
+    <string name="manage_flight_count">%1$d flights</string>
+
+    <string name="manage_item_seats">Seats</string>
+    <string name="manage_item_price">Price per Seat</string>
+
+    <string name="manage_btn_update">Update Status</string>
+    <string name="manage_btn_delete">Delete</string>
+
+    <string name="manage_dialog_status_title">Update Flight Status</string>
+    <string name="manage_dialog_delete_title">Delete Flight</string>
+    <string name="manage_dialog_delete_msg">Are you sure you want to delete flight %1$s? This cannot be undone.</string>
+    <string name="manage_dialog_confirm">Confirm</string>
+    <string name="manage_dialog_cancel">Cancel</string>
+
+    <string name="manage_toast_updated">Flight status updated</string>
+    <string name="manage_toast_deleted">Flight deleted</string>
+    <string name="manage_toast_failed">Action failed. Try again.</string>
+
+    <string name="manage_empty_title">No flights available</string>
+    <string name="manage_empty_desc">Add flights from the admin dashboard</string>
+
+    <string name="cd_manage_back">Go back</string>
+
+</resources>

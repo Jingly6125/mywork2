@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="track_screen_padding">24dp</dimen>
+    <dimen name="track_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="track_back_btn_size">40dp</dimen>
+    <dimen name="track_title_margin_start">16dp</dimen>
+    <dimen name="track_title_size">22sp</dimen>
+    <dimen name="track_subtitle_margin_start">56dp</dimen>
+    <dimen name="track_subtitle_margin_top">6dp</dimen>
+    <dimen name="track_subtitle_size">13sp</dimen>
+
+    <dimen name="track_search_card_margin_top">24dp</dimen>
+    <dimen name="track_search_card_padding">20dp</dimen>
+
+    <dimen name="track_label_size">11sp</dimen>
+    <dimen name="track_input_height">52dp</dimen>
+    <dimen name="track_input_margin_top">6dp</dimen>
+    <dimen name="track_input_padding_h">16dp</dimen>
+    <dimen name="track_input_text_size">15sp</dimen>
+
+    <dimen name="track_btn_height">52dp</dimen>
+    <dimen name="track_btn_margin_top">16dp</dimen>
+    <dimen name="track_btn_text_size">16sp</dimen>
+
+    <dimen name="track_result_card_margin_top">24dp</dimen>
+    <dimen name="track_result_card_padding">24dp</dimen>
+
+    <dimen name="track_flight_no_size">20sp</dimen>
+    <dimen name="track_route_size">26sp</dimen>
+    <dimen name="track_route_margin_top">10dp</dimen>
+
+    <dimen name="track_badge_padding_h">14dp</dimen>
+    <dimen name="track_badge_padding_v">6dp</dimen>
+    <dimen name="track_badge_text_size">12sp</dimen>
+
+    <dimen name="track_divider_margin">16dp</dimen>
+
+    <dimen name="track_airport_code_size">22sp</dimen>
+    <dimen name="track_time_size">13sp</dimen>
+    <dimen name="track_time_margin_top">4dp</dimen>
+    <dimen name="track_dep_arr_label_size">11sp</dimen>
+    <dimen name="track_dep_arr_label_margin_top">2dp</dimen>
+
+    <dimen name="track_plane_size">20sp</dimen>
+    <dimen name="track_timeline_margin_h">12dp</dimen>
+    <dimen name="track_date_margin_top">6dp</dimen>
+    <dimen name="track_date_size">11sp</dimen>
+
+    <dimen name="track_row_margin_top">12dp</dimen>
+    <dimen name="track_row_label_size">13sp</dimen>
+    <dimen name="track_row_value_size">14sp</dimen>
+
+    <dimen name="track_not_found_margin_top">24dp</dimen>
+    <dimen name="track_not_found_padding">40dp</dimen>
+    <dimen name="track_not_found_icon_size">40sp</dimen>
+    <dimen name="track_not_found_title_size">16sp</dimen>
+    <dimen name="track_not_found_title_margin_top">12dp</dimen>
+    <dimen name="track_not_found_desc_size">13sp</dimen>
+    <dimen name="track_not_found_desc_margin_top">6dp</dimen>
+
+</resources>

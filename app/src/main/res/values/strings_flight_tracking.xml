@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="track_title">Track Flight</string>
+    <string name="track_subtitle">Enter a flight number to see its status</string>
+
+    <string name="track_label_flight_no">FLIGHT NUMBER</string>
+    <string name="track_hint_flight_no">e.g. KQ101</string>
+    <string name="track_btn">Track Flight</string>
+
+    <string name="track_label_departure">Departure</string>
+    <string name="track_label_arrival">Arrival</string>
+    <string name="track_label_seats">Available Seats</string>
+    <string name="track_label_price">Price per Seat</string>
+
+    <string name="track_not_found_title">Flight Not Found</string>
+    <string name="track_not_found_desc">No flight matched that number. Check your entry and try again.</string>
+
+    <string name="track_error_empty">Please enter a flight number</string>
+
+    <string name="cd_track_back">Go back</string>
+
+</resources>

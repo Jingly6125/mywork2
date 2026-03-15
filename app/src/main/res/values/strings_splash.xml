@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="splash_app_name">AeroBook</string>
+    <string name="splash_tagline">Your flights. Your way.</string>
+
+    <string name="splash_btn_passenger">Passenger Login</string>
+    <string name="splash_btn_register">Create Account</string>
+    <string name="splash_btn_admin">Admin Portal</string>
+
+</resources>

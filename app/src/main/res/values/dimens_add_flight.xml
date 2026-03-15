@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="add_screen_padding">24dp</dimen>
+    <dimen name="add_screen_padding_bottom">40dp</dimen>
+
+    <dimen name="add_back_btn_size">40dp</dimen>
+    <dimen name="add_title_margin_start">16dp</dimen>
+    <dimen name="add_title_size">22sp</dimen>
+    <dimen name="add_subtitle_margin_start">56dp</dimen>
+    <dimen name="add_subtitle_margin_top">6dp</dimen>
+    <dimen name="add_subtitle_size">13sp</dimen>
+
+    <dimen name="add_card_margin_top">24dp</dimen>
+    <dimen name="add_card_padding">20dp</dimen>
+
+    <dimen name="add_label_size">11sp</dimen>
+    <dimen name="add_input_height">52dp</dimen>
+    <dimen name="add_input_margin_top">6dp</dimen>
+    <dimen name="add_input_padding_h">16dp</dimen>
+    <dimen name="add_input_text_size">15sp</dimen>
+    <dimen name="add_field_gap">16dp</dimen>
+    <dimen name="add_pair_gap">8dp</dimen>
+    <dimen name="add_arrow_size">20sp</dimen>
+
+    <dimen name="add_error_margin_top">12dp</dimen>
+    <dimen name="add_error_size">13sp</dimen>
+
+    <dimen name="add_info_margin_top">16dp</dimen>
+    <dimen name="add_info_padding">14dp</dimen>
+    <dimen name="add_info_icon_size">16sp</dimen>
+    <dimen name="add_info_icon_margin_end">10dp</dimen>
+    <dimen name="add_info_text_size">12sp</dimen>
+
+    <dimen name="add_btn_height">56dp</dimen>
+    <dimen name="add_btn_margin_top">24dp</dimen>
+    <dimen name="add_btn_text_size">16sp</dimen>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="dash_greeting_morning">Good Morning,</string>
+    <string name="dash_greeting_afternoon">Good Afternoon,</string>
+    <string name="dash_greeting_evening">Good Evening,</string>
+    <string name="dash_default_name">Passenger</string>
+    <string name="dash_btn_logout">Logout</string>
+
+    <string name="dash_hero_label">WHERE TO TODAY?</string>
+    <string name="dash_hero_title">Find and book your\nnext flight</string>
+    <string name="dash_hero_btn">Search Flights</string>
+
+    <string name="dash_section_quick">QUICK ACTIONS</string>
+    <string name="dash_card_search">Search</string>
+    <string name="dash_card_track">Track</string>
+
+    <string name="dash_section_bookings">MY BOOKINGS</string>
+    <string name="dash_booking_count">%1$d trips</string>
+
+    <string name="dash_empty_title">No bookings yet</string>
+    <string name="dash_empty_desc">Search for a flight and make your first booking</string>
+    <string name="dash_empty_btn">Search Flights</string>
+
+</resources>

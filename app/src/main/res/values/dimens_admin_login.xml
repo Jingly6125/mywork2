@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="admin_login_screen_padding">28dp</dimen>
+    <dimen name="admin_login_padding_bottom">40dp</dimen>
+
+    <dimen name="admin_login_back_btn_size">40dp</dimen>
+
+    <dimen name="admin_login_icon_size">80dp</dimen>
+    <dimen name="admin_login_icon_margin_top">32dp</dimen>
+    <dimen name="admin_login_icon_text_size">36sp</dimen>
+
+    <dimen name="admin_login_title_size">30sp</dimen>
+    <dimen name="admin_login_title_margin_top">20dp</dimen>
+
+    <dimen name="admin_login_subtitle_size">13sp</dimen>
+    <dimen name="admin_login_subtitle_margin_top">6dp</dimen>
+
+    <dimen name="admin_login_accent_width">40dp</dimen>
+    <dimen name="admin_login_accent_height">3dp</dimen>
+    <dimen name="admin_login_accent_margin_top">16dp</dimen>
+
+    <dimen name="admin_login_label_size">11sp</dimen>
+    <dimen name="admin_login_first_label_margin_top">36dp</dimen>
+    <dimen name="admin_login_label_margin_top">20dp</dimen>
+
+    <dimen name="admin_login_input_height">52dp</dimen>
+    <dimen name="admin_login_input_margin_top">6dp</dimen>
+    <dimen name="admin_login_input_padding_h">16dp</dimen>
+    <dimen name="admin_login_input_text_size">15sp</dimen>
+
+    <dimen name="admin_login_error_margin_top">12dp</dimen>
+    <dimen name="admin_login_error_size">13sp</dimen>
+
+    <dimen name="admin_login_btn_height">56dp</dimen>
+    <dimen name="admin_login_btn_margin_top">28dp</dimen>
+    <dimen name="admin_login_btn_text_size">16sp</dimen>
+
+    <dimen name="admin_login_info_margin_top">20dp</dimen>
+    <dimen name="admin_login_info_padding">14dp</dimen>
+    <dimen name="admin_login_info_icon_size">16sp</dimen>
+    <dimen name="admin_login_info_icon_margin_end">10dp</dimen>
+    <dimen name="admin_login_info_text_size">12sp</dimen>
+
+    <dimen name="admin_login_footer_margin_top">28dp</dimen>
+    <dimen name="admin_login_footer_size">12sp</dimen>
+
+</resources>

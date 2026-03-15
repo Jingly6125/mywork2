@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnDelete" type="id">btnDelete</item>
+    <item name="btnUpdateStatus" type="id">btnUpdateStatus</item>
+    <item name="tvItemPrice" type="id">tvItemPrice</item>
+    <item name="tvItemSeats" type="id">tvItemSeats</item>
+    <item name="tvItemTimes" type="id">tvItemTimes</item>
+    <item name="tvPayTotal" type="id">tvPayTotal</item>
+    <item name="tvPaySeats" type="id">PaySeats</item>
+    <item name="tvPayDate" type="id">PayDate</item>
+    <item name="tvPayFlightNo" type="id">PayFlightNo</item>
+</resources>

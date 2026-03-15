@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="splash_screen_padding">28dp</dimen>
+
+    <dimen name="splash_glow_size">140dp</dimen>
+    <dimen name="splash_icon_size">100dp</dimen>
+    <dimen name="splash_icon_text_size">48sp</dimen>
+
+    <dimen name="splash_app_name_size">42sp</dimen>
+    <dimen name="splash_app_name_margin_top">28dp</dimen>
+
+    <dimen name="splash_tagline_size">16sp</dimen>
+    <dimen name="splash_tagline_margin_top">8dp</dimen>
+
+    <dimen name="splash_accent_width">50dp</dimen>
+    <dimen name="splash_accent_height">3dp</dimen>
+    <dimen name="splash_accent_margin_top">20dp</dimen>
+
+    <dimen name="splash_btn_passenger_height">56dp</dimen>
+    <dimen name="splash_btn_passenger_text_size">16sp</dimen>
+
+    <dimen name="splash_btn_register_height">52dp</dimen>
+    <dimen name="splash_btn_register_margin_top">12dp</dimen>
+    <dimen name="splash_btn_register_text_size">15sp</dimen>
+
+    <dimen name="splash_btn_admin_height">48dp</dimen>
+    <dimen name="splash_btn_admin_margin_top">12dp</dimen>
+    <dimen name="splash_btn_admin_text_size">14sp</dimen>
+
+    <dimen name="splash_bottom_spacer">20dp</dimen>
+
+</resources>

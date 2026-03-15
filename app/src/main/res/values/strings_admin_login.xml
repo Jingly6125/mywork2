@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="admin_login_title">Admin Portal</string>
+    <string name="admin_login_subtitle">Restricted access — AeroBook staff only</string>
+
+    <string name="admin_login_label_username">USERNAME</string>
+    <string name="admin_login_label_password">PASSWORD</string>
+    <string name="admin_login_label_secret">SECRET CODE</string>
+
+    <string name="admin_login_hint_username">admin</string>
+    <string name="admin_login_hint_password">Enter password</string>
+    <string name="admin_login_hint_secret">Admin secret code</string>
+
+    <string name="admin_login_btn">Login as Admin</string>
+
+    <string name="admin_login_info">Default credentials: username: admin  |  password: admin123  |  secret: AERO2024</string>
+
+    <string name="admin_login_error_empty">All fields are required</string>
+    <string name="admin_login_error_invalid">Invalid credentials or secret code</string>
+
+    <string name="admin_login_footer">AeroBook Admin v1.0</string>
+
+    <string name="cd_admin_back">Go back</string>
+
+</resources>

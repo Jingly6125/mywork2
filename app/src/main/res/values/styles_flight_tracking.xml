@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TrackTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/track_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/track_title_margin_start</item>
+    </style>
+
+    <style name="TrackSubtitle">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/track_subtitle_size</item>
+        <item name="android:layout_marginTop">@dimen/track_subtitle_margin_top</item>
+        <item name="android:layout_marginStart">@dimen/track_subtitle_margin_start</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackSectionLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/track_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/track_input_height</item>
+        <item name="android:layout_marginTop">@dimen/track_input_margin_top</item>
+        <item name="android:background">@drawable/input_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/gray_mid</item>
+        <item name="android:paddingStart">@dimen/track_input_padding_h</item>
+        <item name="android:paddingEnd">@dimen/track_input_padding_h</item>
+        <item name="android:textSize">@dimen/track_input_text_size</item>
+    </style>
+
+    <style name="TrackButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/track_btn_height</item>
+        <item name="android:layout_marginTop">@dimen/track_btn_margin_top</item>
+        <item name="android:background">@drawable/btn_primary_bg</item>
+        <item name="android:textColor">@color/navy_dark</item>
+        <item name="android:textSize">@dimen/track_btn_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="TrackFlightNumber">
+        <item name="android:textColor">@color/sky_blue</item>
+        <item name="android:textSize">@dimen/track_flight_no_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackStatusBadge">
+        <item name="android:background">@drawable/badge_info_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/track_badge_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingStart">@dimen/track_badge_padding_h</item>
+        <item name="android:paddingEnd">@dimen/track_badge_padding_h</item>
+        <item name="android:paddingTop">@dimen/track_badge_padding_v</item>
+        <item name="android:paddingBottom">@dimen/track_badge_padding_v</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackRouteText">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/track_route_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">@dimen/track_route_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackAirportCode">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/track_airport_code_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackTimeText">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/track_time_size</item>
+        <item name="android:layout_marginTop">@dimen/track_time_margin_top</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackDepArrLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/track_dep_arr_label_size</item>
+        <item name="android:layout_marginTop">@dimen/track_dep_arr_label_margin_top</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackRowLabel">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/track_row_label_size</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackRowValueGreen">
+        <item name="android:textColor">@color/success</item>
+        <item name="android:textSize">@dimen/track_row_value_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackRowValueGold">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/track_row_value_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackNotFoundTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/track_not_found_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/track_not_found_title_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TrackNotFoundDesc">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/track_not_found_desc_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginTop">@dimen/track_not_found_desc_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+</resources>

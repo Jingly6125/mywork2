@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="view_bookings_title">View Bookings</string>
+    <string name="view_bookings_subtitle">All passenger booking records</string>
+
+    <string name="view_bookings_stat_total">Total Bookings</string>
+    <string name="view_bookings_stat_revenue">Total Revenue</string>
+
+    <string name="view_bookings_section">ALL BOOKINGS</string>
+    <string name="view_bookings_count">%1$d bookings</string>
+
+    <string name="view_bookings_item_flight_no">Flight No</string>
+    <string name="view_bookings_item_date">Date</string>
+    <string name="view_bookings_item_seats">Seats</string>
+    <string name="view_bookings_item_mpesa">M-Pesa</string>
+    <string name="view_bookings_item_total">Total Paid</string>
+
+    <string name="view_bookings_empty_title">No bookings yet</string>
+    <string name="view_bookings_empty_desc">Bookings will appear here once passengers start booking flights</string>
+
+    <string name="cd_view_bookings_back">Go back</string>
+
+</resources>

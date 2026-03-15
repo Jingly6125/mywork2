@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="RegisterTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/register_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">@dimen/register_title_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="RegisterSubtitle">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/register_subtitle_size</item>
+        <item name="android:layout_marginTop">@dimen/register_subtitle_margin_top</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="RegisterFieldLabel">
+        <item name="android:textColor">@color/sky_light</item>
+        <item name="android:textSize">@dimen/register_label_size</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="RegisterInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/register_input_height</item>
+        <item name="android:layout_marginTop">@dimen/register_input_margin_top</item>
+        <item name="android:background">@drawable/input_bg</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/gray_mid</item>
+        <item name="android:paddingStart">@dimen/register_input_padding_h</item>
+        <item name="android:paddingEnd">@dimen/register_input_padding_h</item>
+        <item name="android:textSize">@dimen/register_input_text_size</item>
+    </style>
+
+    <style name="RegisterError">
+        <item name="android:textColor">#EF476F</item>
+        <item name="android:textSize">@dimen/register_error_size</item>
+        <item name="android:layout_marginTop">@dimen/register_error_margin_top</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="RegisterPrimaryButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/register_btn_height</item>
+        <item name="android:layout_marginTop">@dimen/register_btn_margin_top</item>
+        <item name="android:background">@drawable/btn_primary_bg</item>
+        <item name="android:textColor">@color/navy_dark</item>
+        <item name="android:textSize">@dimen/register_btn_text_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="RegisterDividerText">
+        <item name="android:textColor">@color/gray_mid</item>
+        <item name="android:textSize">@dimen/register_divider_text_size</item>
+        <item name="android:layout_marginStart">@dimen/register_divider_text_margin_h</item>
+        <item name="android:layout_marginEnd">@dimen/register_divider_text_margin_h</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="RegisterOutlineButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/register_login_btn_height</item>
+        <item name="android:layout_marginTop">@dimen/register_login_btn_margin_top</item>
+        <item name="android:background">@drawable/btn_outline_bg</item>
+        <item name="android:textColor">@color/sky_blue</item>
+        <item name="android:textSize">@dimen/register_login_btn_text_size</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+</resources>
